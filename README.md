@@ -4,6 +4,16 @@ Custom **Android 17** ROM for the Samsung Galaxy A52s 5G (SM7325), based on
 **AOSP `android-17.0.0_r1`** with LineageOS device/hardware support and
 crDroid-derived features.
 
+> **Support / testers:** [Telegram](https://t.me/IchthysOS) ·
+> **Bugs:** [Issues](https://github.com/kusti420/ichthysos_manifest/issues) ·
+> **Download:** builds are posted in the [Telegram group](https://t.me/IchthysOS)
+
+<p align="center">
+  <a href="https://github.com/kusti420/ichthysos_manifest/issues">🐞 Issues</a>
+  •
+  <a href="https://t.me/IchthysOS">💬 Telegram</a>
+</p>
+
 This is the **manifest repo** — it doesn't contain source, it tells `repo`
 which trees to fetch. It's cloned into `.repo/local_manifests/` on top of the
 stock AOSP manifest.
